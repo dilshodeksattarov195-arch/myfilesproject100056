@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "clustervync",
+        "uuid": 53032,
+        "checksum": "7jtdu"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
